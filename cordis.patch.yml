@@ -1,0 +1,4 @@
+# Bundle patch: mount the deadline table row once in this profile.
+- insert:
+    - id: best-ddl
+      name: dsh-best-ddl

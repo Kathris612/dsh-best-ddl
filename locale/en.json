@@ -1,0 +1,6 @@
+{
+  "meta": {
+    "title": "dsh-best ddl",
+    "description": "Adds a Deadline entry to the sidebar that opens a two-column deadline event table in the main column. Pick a concrete date, Always, or Not urgent for each event; events are grouped and sorted automatically by urgency, and overdue or soon-due dates are marked with theme colors. Add and delete events with 6-second undo, export CSV, print, and back up or import JSON. Events are saved under this computer's DSH data directory and are not sent over the network or synced between devices. Turning the plugin off removes the entry and page while keeping the saved data file."
+  }
+}
